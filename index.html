@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Beautiful Palette — Demo</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="site">
+      <header class="nav">
+        <div class="brand">Beautiful Palette</div>
+        <button id="toggle" class="btn">Animate</button>
+      </header>
+
+      <section class="hero">
+        <div class="hero-inner">
+          <h1 class="title">A simple, beautiful color-forward website</h1>
+          <p class="subtitle">Clean layout, delightful colors, and tiny interactions — ready to customize.</p>
+          <div class="actions">
+            <a class="btn primary" href="#colors">See colors</a>
+            <a class="btn ghost" href="#about">About</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="colors" class="palette">
+        <h2 class="section-title">Palette</h2>
+        <div class="swatches">
+          <div class="swatch"><div style="background:var(--accent1)"></div><span>Sunset</span></div>
+          <div class="swatch"><div style="background:var(--accent2)"></div><span>Coral</span></div>
+          <div class="swatch"><div style="background:var(--accent3)"></div><span>Violet</span></div>
+          <div class="swatch"><div style="background:var(--accent4)"></div><span>Teal</span></div>
+          <div class="swatch"><div style="background:var(--muted)"></div><span>Stone</span></div>
+        </div>
+      </section>
+
+      <section id="about" class="cards">
+        <div class="card">
+          <h3>Responsive</h3>
+          <p>Built with flexible CSS so it looks great on phones, tablets, and desktop.</p>
+        </div>
+        <div class="card">
+          <h3>Accessible</h3>
+          <p>High-contrast text, clear focus styles, and semantic markup for screen readers.</p>
+        </div>
+        <div class="card">
+          <h3>Customizable</h3>
+          <p>Easily swap colors in <code>styles.css</code> to make it yours.</p>
+        </div>
+      </section>
+
+      <section id="embed" class="embed-section">
+        <h2 class="section-title">Embed a YouTube Video</h2>
+        <div class="embed-ui">
+          <input id="yt-input" type="url" placeholder="Paste a YouTube video URL or channel link" value="https://www.youtube.com/shorts/Ug2FaO4yizc" />
+          <div class="embed-controls">
+            <button id="embed-btn" class="btn primary">Embed</button>
+            <a id="open-channel" class="btn ghost" href="https://www.youtube.com/@random_stn" target="_blank" rel="noopener">Open Channel</a>
+          </div>
+        </div>
+        <div id="embed-output" class="embed-output" aria-live="polite"></div>
+      </section>
+
+      <footer class="foot">Made with care • Open and free to edit</footer>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

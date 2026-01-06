@@ -1,0 +1,64 @@
+:root{
+  --bg-gradient: linear-gradient(135deg,#FFB08B 0%,#FFC8A2 25%, #C9A7FF 55%, #7EE7D9 100%);
+  --accent1: #FF7A59;
+  --accent2: #FFB86B;
+  --accent3: #9B8CFF;
+  --accent4: #33C6A6;
+  --muted: #F4F6F8;
+  --text: #0f1724;
+  --glass: rgba(255,255,255,0.6);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  color:var(--text);
+  background:var(--bg-gradient);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+.site{min-height:100vh;display:flex;flex-direction:column}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:20px 28px}
+.brand{font-family:Poppins, Inter; font-weight:600; color:white; font-size:20px; text-shadow:0 2px 8px rgba(0,0,0,0.15)}
+.btn{border:0;padding:10px 14px;border-radius:10px;background:transparent;cursor:pointer;font-weight:600}
+.btn:focus{outline:3px solid rgba(0,0,0,0.08)}
+.btn.primary{background:white;color:var(--text);box-shadow:0 6px 20px rgba(12,20,30,0.12)}
+.btn.ghost{background:transparent;color:white;border:1px solid rgba(255,255,255,0.18)}
+
+.hero{display:flex;align-items:center;justify-content:center;padding:80px 20px;background:transparent}
+.hero-inner{max-width:1000px;text-align:center;padding:48px;border-radius:18px;background:linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.75));box-shadow:0 10px 40px rgba(12,20,30,0.12)}
+.title{font-size:clamp(28px,4vw,44px);margin:0 0 12px 0;font-family:Poppins}
+.subtitle{margin:0 0 20px 0;color:#334155}
+.actions{display:flex;gap:12px;justify-content:center}
+
+.section-title{font-size:20px;text-align:center;margin:36px 0 12px;color:#06202b}
+.palette{padding:28px 20px}
+.swatches{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+.swatch{display:flex;flex-direction:column;align-items:center;gap:10px}
+.swatch div{width:120px;height:120px;border-radius:16px;box-shadow:0 8px 24px rgba(12,20,30,0.12)}
+.swatch span{color:#08202a}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;padding:28px}
+.card{background:rgba(255,255,255,0.8);padding:18px;border-radius:14px;box-shadow:0 8px 30px rgba(12,20,30,0.08)}
+.card h3{margin:0 0 8px 0}
+.foot{text-align:center;padding:22px;color:#05202a}
+
+.embed-section{padding:28px 20px}
+.embed-ui{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;align-items:center}
+.embed-ui input{min-width:280px;max-width:680px;padding:10px 12px;border-radius:10px;border:1px solid rgba(12,20,30,0.06)}
+.embed-controls{display:flex;gap:8px}
+.embed-output{margin-top:18px;display:flex;justify-content:center}
+.embed-output iframe{width:100%;max-width:900px;height:506px;border-radius:12px;border:0;box-shadow:0 12px 36px rgba(12,20,30,0.12)}
+
+@media (max-width:600px){
+  .hero{padding:36px 14px}
+  .hero-inner{padding:28px}
+  .swatch div{width:90px;height:90px}
+}
+
+/* subtle animated gradient when .animate class is present */
+.animate{animation:slide 8s ease-in-out infinite alternate}
+@keyframes slide{0%{filter:hue-rotate(0deg)}50%{filter:hue-rotate(15deg) }100%{filter:hue-rotate(-10deg)}}
